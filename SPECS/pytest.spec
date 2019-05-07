@@ -4,7 +4,7 @@
 
 Name:           pytest
 Version:        3.4.2
-Release:        12%{?dist}
+Release:        13%{?dist}
 Summary:        Simple powerful testing with Python
 License:        MIT
 URL:            http://pytest.org
@@ -159,6 +159,10 @@ PYTHONPATH=%{buildroot}%{python3_sitelib} \
 %endif
 
 %changelog
+* Wed Apr 03 2019 Tomas Orsava <torsava@redhat.com> - 3.4.2-13
+- Bumping due to problems with modular RPM upgrade path (#1695587)
+- Related: rhbz#1693974
+
 * Tue Oct 09 2018 Lumír Balhar <lbalhar@redhat.com> - 3.4.2-12
 - Remove unversioned provides
 - Resolves: rhbz#1628242
