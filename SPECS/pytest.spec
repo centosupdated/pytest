@@ -92,6 +92,7 @@ Requires: python%{python3_pkgversion}-attrs >= 17.4
 Requires: python%{python3_pkgversion}-iniconfig
 Requires: python%{python3_pkgversion}-more-itertools >= 4
 Requires: python%{python3_pkgversion}-packaging
+Requires: python%{python3_pkgversion}-pluggy >= 0.12
 Requires: python%{python3_pkgversion}-py >= 1.8.2
 Requires: python%{python3_pkgversion}-setuptools
 Requires: python%{python3_pkgversion}-toml
